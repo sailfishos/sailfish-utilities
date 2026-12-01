@@ -20,3 +20,5 @@ tools/repair_rpm_db
 sailfish-tiny-tools
 utilities.json
 tools/config.hpp
+*.ts
+*.qm

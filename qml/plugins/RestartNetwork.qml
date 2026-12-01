@@ -9,7 +9,7 @@ ActionItem {
     actionName: qsTrId("sailfish-tools-bt-restart")
     deviceLockRequired: false
     //% "Restart network subsystem if anything wrong happened with "
-    //% "connectivity (WLAN, mobile data)."
+    //% "connectivity (Wi-Fi, mobile data)."
     description: qsTrId("sailfish-utilities-me-restart-network-desc")
 
     function action(on_reply, on_error) {
